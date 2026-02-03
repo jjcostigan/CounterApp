@@ -1,11 +1,13 @@
 let countEl = document.getElementById("count-el")
 let saveEl = document.getElementById("save-el")
+
 let count = 0
-const clearBtn = document.getElementById("clear-btn")
+
 
 function increment() {
     count += 1
     countEl.textContent = count
+    console.log('incremented doh')
 }
 
 function save() {
@@ -15,6 +17,13 @@ function save() {
     count = 0
 }
 
-clearBtn.addEventListener("click", function() {
-    count.reset();
-});
+
+
+function clear() {
+    console.log('clicked')
+    count = 0
+    countEl.textContent = count
+    countStr = ''
+    saveEl.textContent = countStr
+
+}
